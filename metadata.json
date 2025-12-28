@@ -1,0 +1,8 @@
+{
+  "name": "GrA X Cloud",
+  "description": "A comprehensive web application demonstrating a wide range of Google Gemini API features, including chat, image/video generation and analysis, real-time conversation, grounding, TTS, and more.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
